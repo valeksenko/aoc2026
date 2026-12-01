@@ -7,5 +7,11 @@ defmodule AoC2026.Day01.Part1 do
   @impl AoC2026.Day
   def run(data) do
     data
+    |> Enum.map(&String.to_integer/1)
+    |> Enum.frequencies()
+    |> Enum.sort_by(&elem(&1, 1), :desc)
+    |> Enum.take(3)
+    |> Enum.map(&elem(&1, 0))
+    |> Enum.product()
   end
 end
