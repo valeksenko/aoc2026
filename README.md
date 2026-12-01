@@ -1,21 +1,12 @@
-# Aoc2026
+# AoC2026 🎄
 
-**TODO: Add description**
+Solutions in Elixir for [Advent of Code 2026](https://adventofcode.com/2026)
 
-## Installation
+Run specific day: `mix day DAY_NUM PART_NUM`. Example: `mix day 8 2`
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `aoc2026` to your list of dependencies in `mix.exs`:
+Tests: `mix test`
 
-```elixir
-def deps do
-  [
-    {:aoc2026, "~> 0.1.0"}
-  ]
-end
-```
+<!--- advent_readme_stars table --->
+## 2026 Results
 
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/aoc2026>.
-
+<!--- advent_readme_stars table --->
